@@ -1,0 +1,14 @@
+/* Estilos gerais do corpo da página */
+body {
+  background-color: #ffffff;
+  color: #000000;
+  font-family: sans-serif;
+}
+
+/* Estilos das seções */
+section {
+  background-color: #f2f2f2;
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 5px;
+}
